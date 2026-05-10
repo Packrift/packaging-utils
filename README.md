@@ -67,6 +67,10 @@ Returns whether an item can fit inside a carton after applying padding. Dimensio
 
 Returns fitting cartons sorted by unused volume, smallest first.
 
+## Guides
+
+- [Warehouse carton-fit workflow](docs/warehouse-carton-fit-workflow.md)
+
 ## License
 
 MIT
