@@ -1,0 +1,43 @@
+{
+  "name": "@packrift/packaging-utils",
+  "version": "0.1.0",
+  "description": "Small packaging calculators for dimensional weight, carton fit, and shipping-supply selection.",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "packaging",
+    "shipping",
+    "dimensional-weight",
+    "carton",
+    "ecommerce",
+    "fulfillment"
+  ],
+  "homepage": "https://packrift.github.io/packaging-utils/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Packrift/packaging-utils.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Packrift/packaging-utils/issues"
+  },
+  "license": "MIT",
+  "files": [
+    "src",
+    "docs",
+    "README.md",
+    "LICENSE"
+  ],
+  "sideEffects": false,
+  "engines": {
+    "node": ">=20"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
